@@ -1,6 +1,7 @@
 import React from 'react';
 import { SectionHeading } from './SectionHeading';
 import { awards } from '../data/awards';
+import { CompanyLogo } from './CompanyLogo';
 
 export const AwardsSection: React.FC = () => (
   <section aria-labelledby="awards-heading">
@@ -14,7 +15,10 @@ export const AwardsSection: React.FC = () => (
           className="border-b border-ink/10 py-5 first:pt-0 last:border-none"
         >
           <div className="flex items-baseline justify-between gap-4">
-            <h3 className="font-sans text-[15px] font-medium text-ink">{entry.label}</h3>
+            <h3 className="font-sans text-[15px] font-medium text-ink">
+              {entry.logo && <CompanyLogo name={entry.logo} />}
+              {entry.label}
+            </h3>
             <span className="shrink-0 font-sans text-xs tabular-nums text-muted">
               {entry.date}
             </span>

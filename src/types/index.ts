@@ -3,7 +3,10 @@ export interface TimelineEntry {
   detail: string;
   date: string;
   url?: string;
+  logo?: CompanyLogoKey;
 }
+
+export type CompanyLogoKey = 'microsoft' | 'hp' | 'jpmorgan' | 'rustcollege';
 
 export type ProjectCategory = 'ml' | 'web' | 'ios';
 

@@ -1,6 +1,7 @@
 import React from 'react';
 import { SectionHeading } from './SectionHeading';
 import { experience } from '../data/experience';
+import { CompanyLogo } from './CompanyLogo';
 
 export const ExperienceSection: React.FC = () => (
   <section aria-labelledby="experience-heading">
@@ -14,6 +15,7 @@ export const ExperienceSection: React.FC = () => (
           className="flex items-start justify-between gap-4 border-b border-ink/10 py-4 first:pt-0 last:border-none"
         >
           <p className="min-w-0 flex-1 font-sans text-[15px] leading-relaxed">
+            {entry.logo && <CompanyLogo name={entry.logo} />}
             {entry.url ? (
               <a
                 href={entry.url}
