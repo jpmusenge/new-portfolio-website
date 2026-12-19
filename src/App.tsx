@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { ContourField } from './components/ContourField';
 import { ThemeToggle } from './components/ThemeToggle';
+import { EducationCorner } from './components/EducationCorner';
 import { HomePage } from './pages/HomePage';
 import { ProjectsPage } from './pages/ProjectsPage';
 import { WritingPage } from './pages/WritingPage';
@@ -19,6 +20,7 @@ const App: React.FC = () => {
     <BrowserRouter>
       <div className="relative min-h-screen bg-paper text-ink">
         <ContourField />
+        <EducationCorner />
 
         <div className="fixed right-6 top-6 z-50 sm:right-8 sm:top-8">
           <ThemeToggle />
