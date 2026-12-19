@@ -11,7 +11,7 @@ export const experience: TimelineEntry[] = [
   },
   {
     label: 'Microsoft',
-    detail: 'Explore Software Engineering Intern, AIOps team',
+    detail: 'Software Engineering Intern, AIOps team',
     date: '05.2025 — 08.2025',
     url: 'https://www.microsoft.com',
   },
