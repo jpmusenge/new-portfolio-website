@@ -11,7 +11,7 @@ import { Footer } from '../components/Footer';
 export const HomePage: React.FC = () => (
   <>
     <div className="space-y-14">
-      <div className="space-y-2">
+      <div className="space-y-3">
         <Header />
         <Intro />
       </div>

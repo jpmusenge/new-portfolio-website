@@ -1,10 +1,15 @@
 import React from 'react';
 import { Cpu } from 'lucide-react';
 
+// One plain sentence about why, in the spirit of hugorcd.com's intro line.
 export const Intro: React.FC = () => (
-  <p className="flex flex-wrap items-center gap-2 font-sans text-base text-muted">
-    Building ML and infra
-    <Cpu size={16} strokeWidth={1.75} className="text-accent" aria-hidden="true" />
-    Math underneath, Python at heart.
+  <p className="font-sans text-base leading-relaxed text-muted">
+    <Cpu
+      size={16}
+      strokeWidth={1.75}
+      className="mr-2 inline-block -translate-y-px align-middle text-accent"
+      aria-hidden="true"
+    />
+    Building software people can rely on, and studying the math that explains why it works.
   </p>
 );
