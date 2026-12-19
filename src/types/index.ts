@@ -3,6 +3,8 @@ export interface TimelineEntry {
   detail: string;
   date: string;
   url?: string;
+  /** Team or focus, shown in italics after the title. */
+  team?: string;
   logo?: CompanyLogoKey;
 }
 
