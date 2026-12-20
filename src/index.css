@@ -104,3 +104,32 @@ body::before {
 ::-webkit-scrollbar-thumb:hover {
   background-color: rgb(var(--muted) / 0.55);
 }
+
+/* Theme switch: ThemeToggle lays a copy of the page, scoped to the incoming
+   theme with these classes, over the real one and reveals it in a growing
+   circle. Colour transitions pause while the real page swaps underneath.
+   Keep the values in step with :root and .dark above. */
+.theme-light {
+  color-scheme: light;
+  --paper: 250 250 250;
+  --ink: 17 17 17;
+  --muted: 107 107 107;
+  --accent: 36 81 214;
+  --flap-a: 214 214 214;
+  --flap-b: 244 244 244;
+}
+.theme-dark {
+  color-scheme: dark;
+  --paper: 11 11 11;
+  --ink: 243 243 243;
+  --muted: 156 156 156;
+  --accent: 124 155 255;
+  --flap-a: 20 20 20;
+  --flap-b: 46 46 46;
+}
+.theme-switching,
+.theme-switching *:not([data-keep-transition]),
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
