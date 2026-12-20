@@ -17,7 +17,7 @@ const links: ContactLink[] = [
   { label: 'Email', href: 'mailto:josephmusengep62@gmail.com', icon: Mail },
   { label: 'GitHub', href: 'https://github.com/jpmusenge', icon: Github },
   { label: 'LinkedIn', href: 'https://linkedin.com/in/joseph-musenge', icon: Linkedin },
-  { label: 'X', href: 'https://x.com/_josephmusenge', icon: XIcon },
+  { label: 'X', href: 'https://x.com/jpmusenge', icon: XIcon },
   { label: 'Instagram', href: 'https://instagram.com/_josephmusenge', icon: Instagram },
 ];
 
